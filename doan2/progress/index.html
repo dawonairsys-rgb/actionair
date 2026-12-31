@@ -60,6 +60,11 @@
   .as .no{background:#FAF7EF;border:1px solid var(--line)}
   .as .no strong{color:var(--ink)}
 
+  .days{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px;list-style:none}
+  .days li{border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center;background:#FAF7EF}
+  .days .d{display:block;font-size:19px;font-weight:800;letter-spacing:-.5px;color:var(--navy)}
+  .days .t{font-size:14.5px;color:#3B424C}
+
   .ask{background:var(--navy);color:#fff;border-radius:18px;padding:28px 24px;text-align:center}
   .ask h2{color:#fff;margin-bottom:8px}
   .ask p{color:#C9D2DD;font-size:15.5px}
@@ -163,8 +168,20 @@
       <div class="point"><b>시공 전에 이 내용을 미리 확인해 주시기 바랍니다.</b> 시공 후 색상 차이가 보이더라도 위와 같은 사유임을 양해 부탁드립니다.</div>
     </section>
 
-    <section class="ask" aria-labelledby="s6">
-      <h2 id="s6">궁금하신 점은 전용 상담번호로 문의해 주세요</h2>
+    <section class="card" aria-labelledby="s6">
+      <div class="num"><i>6</i>온누리상품권 결제</div>
+      <h2 id="s6">온누리상품권은 정해진 날짜에 현장에서 결제합니다</h2>
+      <p>온누리상품권 비대면 결제(키인 결제)는 <b>결제 한도</b>가 있어, 날짜를 정해 두고 <b>현장 결제</b>로 진행할 예정입니다.</p>
+      <ul class="days">
+        <li><span class="d">1월 15일(금)</span><span class="t">오후 5시 ~ 9시</span></li>
+        <li><span class="d">1월 16일(토)</span><span class="t">오후 5시 ~ 9시</span></li>
+        <li><span class="d">2월 12일(금)</span><span class="t">오후 5시 ~ 9시</span></li>
+        <li><span class="d">2월 13일(토)</span><span class="t">오후 5시 ~ 9시</span></li>
+      </ul>
+    </section>
+
+    <section class="ask" aria-labelledby="s7">
+      <h2 id="s7">궁금하신 점은 전용 상담번호로 문의해 주세요</h2>
       <p>세대 예약 순서와 시공 일정을 확인해 안내드리겠습니다.</p>
       <a class="tel" href="tel:15557726"><small>힐스테이트 도안2차 전용 상담</small>1555-7726</a>
     </section>

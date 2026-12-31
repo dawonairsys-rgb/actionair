@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>힐스테이트 도안2차 냉방시스템 — 시공 진행 중간 안내</title>
+<title>힐스테이트 도안2차 냉방시스템 — 시공 일정·도배 마감 안내</title>
 <style>
   :root{
     --navy:#1E2A38; --navy2:#2A3A4D; --gold:#C0A05A; --gold-d:#A8863E;
@@ -21,7 +21,7 @@
   .hero h1{font-size:32px;font-weight:800;letter-spacing:-1.2px;line-height:1.25}
   .hero h1 .g{color:var(--gold)}
   .hero .lead{margin-top:16px;color:#C9D2DD;font-size:16.5px}
-  .date{display:inline-block;margin-top:22px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:100px;padding:7px 15px;font-size:13.5px;font-weight:700;color:#E8ECF1}
+  .date{margin-top:18px;font-size:13.5px;color:#A9B4C2}
 
   main{margin-top:-40px;position:relative;padding-bottom:44px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:26px 24px;margin-bottom:16px}
@@ -34,6 +34,32 @@
   .point{margin-top:16px;background:#FAF7EF;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:14px 16px;font-size:15.5px;color:#3B424C}
   .point b{color:var(--navy)}
 
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px;list-style:none}
+  .steps li{border:1px solid var(--line);border-radius:14px;padding:16px 10px;text-align:center;background:#fff}
+  .steps .when{color:var(--gold-d);font-weight:800;font-size:13.5px;letter-spacing:1px}
+  .steps .what{display:block;font-size:19px;font-weight:800;letter-spacing:-.6px;margin:8px 0 6px;color:var(--ink);line-height:1.3}
+  .steps .note{font-size:13.5px;color:var(--muted)}
+  .steps li.goal{background:var(--navy);border-color:var(--navy)}
+  .steps li.goal .when{color:var(--gold)}
+  .steps li.goal .what{color:#fff}
+  .steps li.goal .note{color:#C9D2DD}
+
+  .photos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+  .photos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#EDE8DC}
+  .caption{margin:10px 0 16px;font-size:13.5px !important;color:var(--muted) !important;line-height:1.6}
+
+  .as{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+  .as div{border-radius:14px;padding:18px 16px}
+  .as .tag{font-size:13px;font-weight:800;letter-spacing:1.5px;color:var(--gold-d)}
+  .as strong{display:block;font-size:18px;font-weight:800;letter-spacing:-.5px;line-height:1.4;margin:10px 0 8px}
+  .as p{font-size:14.5px !important;line-height:1.65}
+  .as .yes{background:var(--navy)}
+  .as .yes .tag{color:var(--gold)}
+  .as .yes strong{color:#fff}
+  .as .yes p{color:#C9D2DD !important}
+  .as .no{background:#FAF7EF;border:1px solid var(--line)}
+  .as .no strong{color:var(--ink)}
+
   .ask{background:var(--navy);color:#fff;border-radius:18px;padding:28px 24px;text-align:center}
   .ask h2{color:#fff;margin-bottom:8px}
   .ask p{color:#C9D2DD;font-size:15.5px}
@@ -45,6 +71,13 @@
   footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:13px}
   footer b{color:var(--ink)}
 
+  @media (max-width:520px){
+    .steps{grid-template-columns:1fr}
+    .steps li{display:grid;grid-template-columns:76px 1fr;align-items:center;column-gap:12px;text-align:left;padding:14px 16px}
+    .steps .when{grid-row:1 / span 2}
+    .steps .what{margin:0;font-size:18px}
+    .as{grid-template-columns:1fr}
+  }
   @media (max-width:420px){
     .hero h1{font-size:27px}
     h2{font-size:20px}
@@ -57,9 +90,10 @@
 
 <header class="hero">
   <div class="wrap">
-    <div class="kick">HILLSTATE DOAN 2 · 중간 안내</div>
-    <h1>냉방시스템 시공,<br><span class="g">순서대로 진행하고 있습니다</span></h1>
-    <p class="lead">예약 안내 링크를 아직 받지 못하셨거나 시공 일정을 잡지 못하신 세대에서 문의가 많아, 현재 진행 상황을 안내드립니다.</p>
+    <div class="kick">HILLSTATE DOAN 2 · 시공 안내</div>
+    <h1>냉방시스템 시공,<br><span class="g">일정과 도배 마감을 안내드립니다</span></h1>
+    <p class="lead">현재 시공 진행 상황과 앞으로의 시공 계획, 그리고 시공 전에 꼭 알고 계셔야 할 도배 마감 관련 내용을 안내드립니다.</p>
+    <p class="date">2026년 12월 31일 기준</p>
   </div>
 </header>
 
@@ -68,28 +102,69 @@
 
     <section class="card" aria-labelledby="s1">
       <div class="num"><i>1</i>진행 상황</div>
-      <h2 id="s1">세대 시공은 현재 진행 중입니다</h2>
-      <p>힐스테이트 도안2차 냉방시스템 세대 시공은 중단 없이 <b>계속 진행하고 있습니다.</b></p>
-      <p>아직 연락을 받지 못하셨더라도 시공이 멈추었거나 접수가 누락된 것이 아니니 안심하셔도 됩니다.</p>
+      <h2 id="s1">1월부터 시공 세대 수를 늘려 5월까지 완료할 계획입니다</h2>
+      <p>세대 시공은 중단 없이 <b>현재도 진행 중</b>이며, 1월부터 하루 시공 세대 수를 단계적으로 늘립니다.</p>
+      <ol class="steps">
+        <li><span class="when">1월부터</span><span class="what">1일 3세대 이상</span><span class="note">단계적 확대 시작</span></li>
+        <li><span class="when">2월부터</span><span class="what">1일 4~5세대</span><span class="note">시공 인력 확대</span></li>
+        <li class="goal"><span class="when">5월까지</span><span class="what">시공 완료 목표</span><span class="note">현재 계약 세대 기준</span></li>
+      </ol>
+      <div class="point">아직 연락을 받지 못하셨더라도 시공이 멈추었거나 접수가 누락된 것이 아니니 안심하셔도 됩니다.</div>
     </section>
 
     <section class="card" aria-labelledby="s2">
       <div class="num"><i>2</i>예약 순서</div>
       <h2 id="s2">계약금 입금 순서대로 예약 일정을 잡고 있습니다</h2>
       <p>시공 예약은 <b>계약금을 입금하신 순서대로</b> 차례로 일정을 잡아 진행하고 있습니다.</p>
-      <p>세대 순서가 되면 예약 안내 링크를 문자로 보내드립니다.</p>
+      <p><b>1월 3주차까지 전 세대에 중도금 납부 안내와 시공일자 예약 링크를 발송할 예정</b>입니다. 세대 순서에 따라 문자로 보내드리며, 현재도 발송을 진행하고 있으니 아직 받지 못하셨더라도 안심하고 기다려 주시기 바랍니다.</p>
       <div class="point"><b>이미 예약 안내 링크를 받으신 세대</b>는 링크에서 희망 일정을 선택해 주시면 일정이 확정됩니다.</div>
     </section>
 
     <section class="card" aria-labelledby="s3">
-      <div class="num"><i>3</i>도배 마감</div>
-      <h2 id="s3">도배는 같은 제조사 벽지를 새로 구매해 시공합니다</h2>
-      <p>처음에는 기존 벽지를 떼어 내어 다시 붙이는 방식으로 마감하려 했습니다.</p>
-      <p>그러나 실제로 해 보니 마감이 오히려 지저분해져, 지금은 <b>세대에 시공된 벽지와 동일한 제조사의 벽지를 구매해</b> 도배하고 있습니다.</p>
+      <div class="num"><i>3</i>도배 마감 방식</div>
+      <h2 id="s3">방·침실·주방은 실내기 옆면을 부분 도배로 마감합니다</h2>
+      <p>거실을 제외한 <b>방, 침실, 주방</b>은 기존 팬코일유닛과 새로 설치하는 시스템에어컨 실내기의 크기가 달라, 실내기 옆면 천장에 부분 도배 마감이 필요합니다.</p>
+      <p>이 부분은 건설사가 시공한 것과 동일한 도배지로 복구합니다.</p>
+      <p>같은 세대 안의 도배지라도 <b>위치마다 빛바램 정도가 다릅니다.</b> 그래서 세대 안 다른 자리의 도배지로 복구하더라도 주변과 색상 차이는 생기며, 정도의 차이만 있을 뿐입니다.</p>
     </section>
 
-    <section class="ask" aria-labelledby="s4">
-      <h2 id="s4">궁금하신 점은 전용 상담번호로 문의해 주세요</h2>
+    <section class="card" aria-labelledby="s4">
+      <div class="num"><i>4</i>시공 전 꼭 확인해 주세요</div>
+      <h2 id="s4">복구한 도배 부분은 주변과 색상 차이가 보입니다</h2>
+      <p>도배지는 빛에 노출되면서 서서히 빛이 바래며, <b>그 정도는 위치마다 다릅니다.</b> 복구한 도배 부분은 주변 도배지와 빛바램 정도가 달라, 도배를 마친 뒤 그 경계가 아래 사진처럼 보이게 됩니다.</p>
+      <div class="photos">
+        <img src="img/wallpaper-1.jpg" width="1400" height="1050" loading="lazy" alt="실내기 옆 천장에 부분 도배한 자리가 주변보다 밝게 보이는 모습 1">
+        <img src="img/wallpaper-2.jpg" width="1400" height="1050" loading="lazy" alt="실내기 옆 천장에 부분 도배한 자리가 주변보다 밝게 보이는 모습 2">
+        <img src="img/wallpaper-3.jpg" width="1050" height="1400" loading="lazy" alt="실내기 옆 천장에 부분 도배한 자리가 주변보다 밝게 보이는 모습 3">
+        <img src="img/wallpaper-4.jpg" width="1400" height="1050" loading="lazy" alt="실내기 옆 천장에 부분 도배한 자리가 주변보다 밝게 보이는 모습 4">
+      </div>
+      <p class="caption">실제 시공 세대의 실내기 옆 천장 사진입니다. 복구한 부분이 주변보다 밝게 보이며, 조명과 보는 각도에 따라 차이가 더 뚜렷하거나 옅게 보일 수 있습니다.</p>
+      <p>이 색상 차이는 시공 불량이 아니라 <b>빛바램 정도의 차이에서 생기는 자연스러운 현상</b>입니다. 복구한 부분도 그 자리에서 주변과 같은 빛에 노출되면서 빛바램 정도가 점차 비슷해지고, 색상 차이도 자연스럽게 줄어듭니다. <b>1~2년 정도</b> 지나면 주변과 유사해질 것으로 보고 있습니다.</p>
+      <p>또한 도배지는 <b>같은 제품이라도 생산 시기에 따라 색감에 미세한 차이</b>가 있을 수 있습니다. 동일한 도배지로 복구하더라도 처음 시공된 도배지와 색감이 완전히 같지 않을 수 있는 이유입니다.</p>
+      <p>세대 출입구 쪽 등 다른 위치의 기존 도배지를 살려서 복구하더라도, 원래 있던 자리와 빛바램 정도가 달라 색상 차이는 마찬가지로 생기며 <b>정도의 차이만 있을 뿐</b>입니다.</p>
+      <p>다만 줄어드는 정도와 기간은 세대의 채광과 생활 환경에 따라 다를 수 있습니다. 같은 방식으로 시공한 인근 단지에도 현재까지 색상 차이가 남아 있는 세대가 있습니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="s5">
+      <div class="num"><i>5</i>A/S 기준</div>
+      <h2 id="s5">시공 하자는 보수하며, 색상 차이는 A/S 대상이 아닙니다</h2>
+      <div class="as">
+        <div class="yes">
+          <span class="tag">A/S 대상</span>
+          <strong>벌어짐·찢김 등 시공 하자</strong>
+          <p>도배 마감에서 발생한 시공 하자는 당연히 보수해 드립니다.</p>
+        </div>
+        <div class="no">
+          <span class="tag">A/S 대상 아님</span>
+          <strong>복구한 도배 부분과 주변의 색상 차이(이색)</strong>
+          <p>위치별 빛바램 정도의 차이로 생기는 자연스러운 현상으로, 보수나 재시공 대상에 포함되지 않습니다.</p>
+        </div>
+      </div>
+      <div class="point"><b>시공 전에 이 내용을 미리 확인해 주시기 바랍니다.</b> 시공 후 색상 차이가 보이더라도 위와 같은 사유임을 양해 부탁드립니다.</div>
+    </section>
+
+    <section class="ask" aria-labelledby="s6">
+      <h2 id="s6">궁금하신 점은 전용 상담번호로 문의해 주세요</h2>
       <p>세대 예약 순서와 시공 일정을 확인해 안내드리겠습니다.</p>
       <a class="tel" href="tel:15557726"><small>힐스테이트 도안2차 전용 상담</small>1555-7726</a>
     </section>
